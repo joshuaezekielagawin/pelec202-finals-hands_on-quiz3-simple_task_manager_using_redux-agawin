@@ -1,0 +1,159 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #f5f8ff 0%, #d7e4ff 100%);
+  padding: 2rem;
+  color: #1f2937;
+}
+
+.task-card {
+  width: min(680px, 100%);
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 24px 80px rgba(14, 30, 58, 0.12);
+  padding: 2rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.task-card h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 2.6vw, 2.6rem);
+  letter-spacing: -0.03em;
+}
+
+.subtitle {
+  margin: 0 0 1.75rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.task-form input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.task-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.task-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 1rem 1.4rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.task-form button:hover {
+  background: #1d4ed8;
+}
+
+.error-message {
+  color: #dc2626;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.task-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1rem 0;
+  color: #475569;
+  font-size: 0.96rem;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.task-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.task-item.completed {
+  background: #e0f2fe;
+  border-color: #bae6fd;
+}
+
+.task-item span {
+  word-break: break-word;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  color: #475569;
+}
+
+.check-button,
+.delete-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.check-button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  background: white;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.check-button:hover {
+  border-color: #2563eb;
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.delete-button {
+  color: #ef4444;
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.delete-button:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.empty-state {
+  color: #64748b;
+  padding: 1rem;
+  text-align: center;
+  background: #f1f5f9;
+  border-radius: 16px;
+}
