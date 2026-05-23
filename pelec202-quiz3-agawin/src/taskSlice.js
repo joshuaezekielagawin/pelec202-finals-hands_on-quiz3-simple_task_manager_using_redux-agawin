@@ -5,7 +5,7 @@ const initialState = {
 };
 
 const taskSlice = createSlice({
-  name: 'taskSlice',
+  name: 'tasks',
   initialState,
   reducers: {
     addTask: {
@@ -26,7 +26,7 @@ const taskSlice = createSlice({
       state.items = state.items.filter((task) => task.id !== action.payload);
     },
     toggleTask(state, action) {
-      const task = state.items.find((item) => item.id === action.payload);
+      const task = state.items.find((task) => task.id === action.payload);
       if (task) {
         task.completed = !task.completed;
       }
